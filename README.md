@@ -1,5 +1,8 @@
 # B70 llama.cpp Cookbook
 
+> **This book has moved.** It is now the [llama.cpp chapter](https://github.com/Treggat/B70-Inference-Cookbook/blob/main/llama.cpp/README.md) of the [B70 Inference Cookbook](https://github.com/Treggat/B70-Inference-Cookbook), with its full history. This repository is archived: old links
+> keep working, but nothing here is updated.
+
 How to run a dense 27B hybrid (the Qwen3.8-27B family, any GGUF that ships the MTP tensors) on one **Intel Arc Pro B70 (32 GB)** with llama.cpp
 SYCL, with fast prefill, image and video input, and MTP speculative decoding in the same `llama-server`.
 
